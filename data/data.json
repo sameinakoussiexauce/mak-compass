@@ -1,0 +1,147 @@
+{
+  "colleges": [
+    {
+      "id": "cocis",
+      "shortName": "CoCIS",
+      "fullName": "College of Computing and Information Sciences",
+      "lat": 0.3318,
+      "lng": 32.5705
+    },
+    {
+      "id": "cedat",
+      "shortName": "CEDAT",
+      "fullName": "College of Engineering, Design, Art and Technology",
+      "lat": 0.3357,
+      "lng": 32.5648
+    },
+    {
+      "id": "chuss",
+      "shortName": "CHUSS",
+      "fullName": "College of Humanities and Social Sciences",
+      "lat": 0.3335,
+      "lng": 32.5682
+    },
+    {
+      "id": "conas",
+      "shortName": "CoNAS",
+      "fullName": "College of Natural Sciences",
+      "lat": 0.3346,
+      "lng": 32.5675
+    },
+    {
+      "id": "cobams",
+      "shortName": "CoBAMS",
+      "fullName": "College of Business and Management Sciences",
+      "lat": 0.3312,
+      "lng": 32.5692
+    },
+    {
+      "id": "chs",
+      "shortName": "CHS",
+      "fullName": "College of Health Sciences",
+      "lat": 0.3389,
+      "lng": 32.5762
+    }
+  ],
+  "programmes": [
+    { "id": "bsc-cs", "name": "BSc in Computer Science", "collegeId": "cocis" },
+    { "id": "bse", "name": "BSc in Software Engineering", "collegeId": "cocis" },
+    { "id": "bis", "name": "Bachelor of Information Systems and Technology", "collegeId": "cocis" },
+    { "id": "bsc-cce", "name": "BSc in Computer and Communications Engineering", "collegeId": "cedat" },
+    { "id": "bsc-civ", "name": "BSc in Civil Engineering", "collegeId": "cedat" },
+    { "id": "ba-econ", "name": "Bachelor of Arts in Economics", "collegeId": "cobams" }
+  ],
+  "mentors": [
+    {
+      "id": "m1",
+      "name": "Brian Mugisha",
+      "college": "CoCIS",
+      "programme": "BSc in Computer Science",
+      "yearOfGraduation": 2025,
+      "languages": ["English", "Luganda"],
+      "availability": "Mon-Fri 8am-5pm",
+      "whatsapp": "256700000001",
+      "bio": "Happy to walk you from the main gate to Block B and explain student portal registration."
+    },
+    {
+      "id": "m2",
+      "name": "Amina Nakato",
+      "college": "CoCIS",
+      "programme": "BSc in Software Engineering",
+      "yearOfGraduation": 2026,
+      "languages": ["English", "French", "Swahili"],
+      "availability": "Mon-Sat 9am-6pm",
+      "whatsapp": "256700000002",
+      "bio": "Bilingual mentor helping international and local freshers settle into CoCIS smoothly."
+    },
+    {
+      "id": "m3",
+      "name": "David Ochieng",
+      "college": "CEDAT",
+      "programme": "BSc in Computer and Communications Engineering",
+      "yearOfGraduation": 2025,
+      "languages": ["English", "Luo"],
+      "availability": "Mon-Fri 10am-4pm",
+      "whatsapp": "256700000003",
+      "bio": "Ask me anything about CEDAT labs, workshops, and finding your first lecture rooms."
+    }
+  ],
+  "timetables": [
+    {
+      "programmeId": "bsc-cs",
+      "year": "First Year",
+      "slots": [
+        {
+          "day": "Monday",
+          "start": "08:00",
+          "end": "10:00",
+          "courseCode": "CSC 1100",
+          "courseName": "Computer Architecture",
+          "room": "CoCIS Block B - Lab 2",
+          "lecturer": "Dr. J. Kizito"
+        },
+        {
+          "day": "Tuesday",
+          "start": "10:00",
+          "end": "12:00",
+          "courseCode": "CSC 1104",
+          "courseName": "Mathematics for Computer Science",
+          "room": "CoCIS Lecture Theatre 1",
+          "lecturer": "Dr. P. Ssemwogerere"
+        },
+        {
+          "day": "Wednesday",
+          "start": "14:00",
+          "end": "16:00",
+          "courseCode": "CSC 1108",
+          "courseName": "Structured and Object-Oriented Programming",
+          "room": "CoCIS Block A - Lab 1",
+          "lecturer": "Ms. R. Namukasa"
+        },
+        {
+          "day": "Thursday",
+          "start": "09:00",
+          "end": "11:00",
+          "courseCode": "DICT 1101",
+          "courseName": "Digital Innovation and Computational Thinking",
+          "room": "CoCIS Conference Room",
+          "lecturer": "Mr. E. Tumusiime"
+        },
+        {
+          "day": "Friday",
+          "start": "11:00",
+          "end": "13:00",
+          "courseCode": "CSC 1108",
+          "courseName": "Programming Practical Session",
+          "room": "CoCIS Block B - Lab 3",
+          "lecturer": "Teaching Assistants"
+        }
+      ]
+    }
+  ],
+  "fallbackAnswers": {
+    "What is a course unit?": "A course unit is one specific subject you study during a semester, like Computer Architecture or Programming.\n\nEach course unit has a code (for example CSC 1100) and carries a set number of credit units based on class hours.\n\nWhat you should do next:\n1. Check your programme's list of core course units for Semester 1.\n2. Confirm the course codes on your official timetable.\n3. Register for all required units on the student portal before the deadline.",
+    "How do I register for my courses?": "Course registration means officially selecting your semester subjects on the Makerere Academic Information Management System (AIMS) student portal so you can sit exams.\n\nWhat you should do next:\n1. Log in to the Makerere student portal using your student number.\n2. Pay the required tuition or functional fees percentage to unlock registration.\n3. Select your Semester 1 course units, submit, and print or save your registration confirmation.",
+    "Where do I find my timetable?": "Your timetable shows the days, times, and lecture rooms for each course unit in your programme.\n\nWhat you should do next:\n1. Check the Timetables section right above on Mak Compass.\n2. Visit your college noticeboard at CoCIS Block A or Block B for any room updates.\n3. Ask your class representative or a Mak Compass mentor if a room changes."
+  }
+}

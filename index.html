@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mak Compass helps first-year students at Makerere University, Kampala find their college, classrooms, and a student mentor on their first days.">
+  <title>Mak Compass — Makerere University First-Year Guide</title>
+
+  <!-- Google Fonts: Space Grotesk (Display) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#hero" aria-label="Mak Compass home">
+        <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#1F3FBF"/>
+          <polygon points="18,7 24,25 18,21 12,25" fill="#F3F1E8"/>
+          <polygon points="18,7 24,25 18,21" fill="#E7E3D5"/>
+          <circle cx="18" cy="18" r="2.2" fill="#D95D39"/>
+        </svg>
+        <span class="brand__name">Mak Compass</span>
+      </a>
+      <span class="brand__campus">Makerere University</span>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="section-eyebrow hero__eyebrow">
+            <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+            First-Year Campus Guide
+          </p>
+
+          <h1 id="hero-heading" class="hero__title">
+            <span class="hero__line-wrap"><span class="hero__line">Lost on campus?</span></span>
+            <span class="hero__line-wrap"><span class="hero__line hero__line--accent">Start here.</span></span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Find your college, lecture rooms, and a friendly student guide for your first days in Kampala.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#find-my-way" class="btn btn--primary" id="hero-cta">
+              <span>Find my way</span>
+              <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero__visual" aria-label="Paper-cut isometric illustration of the Makerere University clock tower, campus buildings, and a map pin">
+          <svg class="hero-svg" viewBox="0 0 520 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-svg-title">
+            <title id="hero-svg-title">Isometric paper-cut illustration of Makerere University campus</title>
+
+            <!-- Layer 1: Folded Paper Campus Map Base -->
+            <g class="hero-svg__map">
+              <!-- Ground paper shadow -->
+              <polygon points="260,398 468,292 260,186 52,292" fill="#111833" fill-opacity="0.08"/>
+              <!-- Left folded map plane -->
+              <polygon points="260,384 62,282 260,180" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.5"/>
+              <!-- Right folded map plane -->
+              <polygon points="260,384 458,282 260,180" fill="#EAE6D7" stroke="#DFD9C5" stroke-width="1.5"/>
+              <!-- Center crease highlight -->
+              <line x1="260" y1="180" x2="260" y2="384" stroke="#1F3FBF" stroke-opacity="0.18" stroke-width="1.5"/>
+              <!-- Subtle campus pathway -->
+              <path d="M148 312 L214 278 L272 308 L352 268" stroke="#1F3FBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8" stroke-opacity="0.55"/>
+              <!-- Origin marker dot -->
+              <circle cx="148" cy="312" r="5" fill="#1F3FBF"/>
+            </g>
+
+            <!-- Layer 2: Left Isometric Campus Building -->
+            <g class="hero-svg__building-left">
+              <!-- Cast shadow -->
+              <polygon points="108,274 176,308 214,289 146,255" fill="#111833" fill-opacity="0.09"/>
+              <!-- Left lit facade -->
+              <polygon points="102,226 164,258 164,302 102,270" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.2"/>
+              <!-- Right shaded facade -->
+              <polygon points="164,258 210,234 210,278 164,302" fill="#E7E3D5" stroke="#DDD8C7" stroke-width="1.2"/>
+              <!-- Deep blue roof -->
+              <polygon points="102,226 148,202 210,234 164,258" fill="#1F3FBF"/>
+              <!-- Roof trim -->
+              <polygon points="164,258 210,234 210,240 164,264" fill="#152C8A"/>
+              <!-- Minimal paper-cut windows -->
+              <polygon points="114,242 124,247 124,260 114,255" fill="#1F3FBF" fill-opacity="0.75"/>
+              <polygon points="136,253 146,258 146,271 136,266" fill="#1F3FBF" fill-opacity="0.75"/>
+              <polygon points="175,260 185,255 185,268 175,273" fill="#1F3FBF" fill-opacity="0.35"/>
+              <polygon points="193,251 202,246 202,259 193,264" fill="#1F3FBF" fill-opacity="0.35"/>
+            </g>
+
+            <!-- Layer 3: Right Isometric Academic Wing -->
+            <g class="hero-svg__building-right">
+              <!-- Cast shadow -->
+              <polygon points="318,266 376,295 426,269 368,240" fill="#111833" fill-opacity="0.09"/>
+              <!-- Left lit facade -->
+              <polygon points="312,212 368,240 368,288 312,260" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.2"/>
+              <!-- Right shaded facade -->
+              <polygon points="368,240 420,214 420,262 368,288" fill="#E7E3D5" stroke="#DDD8C7" stroke-width="1.2"/>
+              <!-- Deep blue stepped roof -->
+              <polygon points="312,212 364,186 420,214 368,240" fill="#1F3FBF"/>
+              <polygon points="334,209 365,194 398,210 367,226" fill="#152C8A"/>
+              <!-- Minimal windows -->
+              <polygon points="325,228 335,233 335,248 325,243" fill="#1F3FBF" fill-opacity="0.7"/>
+              <polygon points="346,238 356,243 356,258 346,253" fill="#1F3FBF" fill-opacity="0.7"/>
+              <polygon points="380,242 390,237 390,252 380,257" fill="#1F3FBF" fill-opacity="0.35"/>
+              <polygon points="399,233 409,228 409,243 399,248" fill="#1F3FBF" fill-opacity="0.35"/>
+            </g>
+
+            <!-- Layer 4: Makerere Main Building Clock Tower -->
+            <g class="hero-svg__tower">
+              <!-- Tower shadow -->
+              <polygon points="212,250 260,275 310,250 262,225" fill="#111833" fill-opacity="0.11"/>
+
+              <!-- Lower plinth left -->
+              <polygon points="208,200 260,226 260,268 208,242" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.3"/>
+              <!-- Lower plinth right -->
+              <polygon points="260,226 312,200 312,242 260,268" fill="#E7E3D5" stroke="#DDD8C7" stroke-width="1.3"/>
+              <!-- Plinth blue cap -->
+              <polygon points="208,200 260,174 312,200 260,226" fill="#1F3FBF"/>
+
+              <!-- Main arched doorway -->
+              <path d="M227 251 L227 231 C227 224 241 231 241 238 L241 258 Z" fill="#1F3FBF"/>
+
+              <!-- Upper tower shaft left -->
+              <polygon points="222,102 260,121 260,210 222,191" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.3"/>
+              <!-- Upper tower shaft right -->
+              <polygon points="260,121 298,102 298,191 260,210" fill="#E7E3D5" stroke="#DDD8C7" stroke-width="1.3"/>
+
+              <!-- Cornice collar -->
+              <polygon points="218,98 260,77 302,98 260,119" fill="#152C8A"/>
+              <polygon points="218,98 260,119 260,126 218,105" fill="#1F3FBF"/>
+              <polygon points="260,119 302,98 302,105 260,126" fill="#152C8A"/>
+
+              <!-- Pyramidal clock tower spire -->
+              <polygon points="260,36 220,98 260,119" fill="#1F3FBF"/>
+              <polygon points="260,36 300,98 260,119" fill="#152C8A"/>
+              <!-- Finial -->
+              <line x1="260" y1="22" x2="260" y2="38" stroke="#D95D39" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="260" cy="21" r="3.5" fill="#D95D39"/>
+
+              <!-- Clock Face (left isometric wall) -->
+              <g transform="translate(241 146)">
+                <ellipse cx="0" cy="0" rx="10" ry="13" transform="skewY(26.5)" fill="#FAF9F4" stroke="#1F3FBF" stroke-width="2.4"/>
+                <circle cx="0" cy="0" r="1.8" fill="#1F3FBF"/>
+                <!-- Clock hands -->
+                <line x1="0" y1="0" x2="0" y2="-8" stroke="#1F3FBF" stroke-width="2" stroke-linecap="round"/>
+                <line class="hero-svg__clock-minute" x1="0" y1="0" x2="6" y2="3" stroke="#D95D39" stroke-width="2" stroke-linecap="round"/>
+              </g>
+
+              <!-- Tall narrow tower louver windows -->
+              <polygon points="234,170 248,177 248,192 234,185" fill="#1F3FBF" fill-opacity="0.22"/>
+              <polygon points="274,142 286,136 286,158 274,164" fill="#1F3FBF" fill-opacity="0.3"/>
+              <polygon points="274,172 286,166 286,184 274,190" fill="#1F3FBF" fill-opacity="0.3"/>
+            </g>
+
+            <!-- Layer 5: Folded Paper Accent Shapes -->
+            <g class="hero-svg__fold">
+              <!-- Top-left folded paper triangle -->
+              <polygon points="78,128 118,108 106,148" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.2"/>
+              <polygon points="118,108 134,136 106,148" fill="#1F3FBF"/>
+              <!-- Bottom-right small folded diamond -->
+              <polygon points="418,332 444,319 444,344" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.2"/>
+              <polygon points="444,319 470,332 444,344" fill="#1F3FBF"/>
+            </g>
+
+            <!-- Layer 6: Floating Map Pin -->
+            <g class="hero-svg__pin-group">
+              <ellipse class="hero-svg__pin-shadow" cx="352" cy="268" rx="14" ry="7" fill="#111833" fill-opacity="0.16"/>
+              <g class="hero-svg__pin">
+                <path d="M352 178 C336.5 178 324 190.5 324 206 C324 227 352 256 352 256 C352 256 380 227 380 206 C380 190.5 367.5 178 352 178 Z" fill="#D95D39"/>
+                <!-- Paper-cut right half shade -->
+                <path d="M352 178 C367.5 178 380 190.5 380 206 C380 227 352 256 352 256 L352 178 Z" fill="#C44D2B"/>
+                <!-- Pin center cutout -->
+                <circle cx="352" cy="206" r="10" fill="#FAF9F4"/>
+              </g>
+            </g>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 2: Find My Way -->
+    <section id="find-my-way" class="section find-way" aria-labelledby="find-way-heading">
+      <div class="container find-way__grid">
+        <div class="find-way__intro">
+          <p class="section-eyebrow">Step 01 — Locate</p>
+          <h2 id="find-way-heading" class="section-title">
+            <span class="hero__line-wrap"><span class="reveal-line">Find your</span></span>
+            <span class="hero__line-wrap"><span class="reveal-line">college &amp; guide.</span></span>
+          </h2>
+          <p class="find-way__lead">
+            Pick your year, college, and programme to get directions and a student mentor.
+          </p>
+
+          <!-- Flat paper-cut isometric floor plan illustration -->
+          <figure class="find-way__visual" aria-hidden="true">
+            <svg class="floorplan-svg" viewBox="0 0 380 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="floorplan-svg__sheet">
+                <!-- Drop shadow -->
+                <polygon points="190,224 352,142 190,60 28,142" fill="#111833" fill-opacity="0.08"/>
+                <!-- Isometric floor plan base -->
+                <polygon points="190,214 38,136 190,58 342,136" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.5"/>
+                <!-- Folded paper wing -->
+                <polygon points="190,58 342,136 266,175 114,97" fill="#EAE6D7" fill-opacity="0.65"/>
+              </g>
+              <g class="floorplan-svg__rooms">
+                <!-- Lecture room walls -->
+                <polygon points="104,136 164,106 218,134 158,164" fill="#1F3FBF" fill-opacity="0.1" stroke="#1F3FBF" stroke-width="1.8"/>
+                <polygon points="168,169 228,139 276,164 216,194" fill="#1F3FBF" fill-opacity="0.16" stroke="#1F3FBF" stroke-width="1.8"/>
+                <!-- Raised blue classroom block -->
+                <polygon points="190,94 234,72 282,97 238,119" fill="#1F3FBF"/>
+                <polygon points="190,94 238,119 238,134 190,109" fill="#152C8A"/>
+                <polygon points="238,119 282,97 282,112 238,134" fill="#294CE0"/>
+              </g>
+              <g class="floorplan-svg__route">
+                <!-- Route line into lecture hall -->
+                <path d="M96 154 L146 180 L212 146" stroke="#D95D39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+                <circle cx="96" cy="154" r="5" fill="#1F3FBF"/>
+                <circle cx="212" cy="146" r="6" fill="#D95D39"/>
+              </g>
+            </svg>
+          </figure>
+        </div>
+
+        <form id="way-form" class="card way-form" novalidate>
+          <div class="field">
+            <label class="field__label" for="year-select">Year</label>
+            <div class="field__select-wrap">
+              <select id="year-select" name="year" class="field__select" required>
+                <option value="">Choose your year</option>
+                <option value="First Year">First Year</option>
+                <option value="Second Year">Second Year</option>
+                <option value="Third Year">Third Year</option>
+                <option value="Fourth Year">Fourth Year</option>
+              </select>
+              <svg class="field__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5 10 12.5 15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="college-select">College</label>
+            <div class="field__select-wrap">
+              <select id="college-select" name="college" class="field__select" required>
+                <option value="">Choose your college</option>
+              </select>
+              <svg class="field__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5 10 12.5 15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="programme-select">Programme</label>
+            <div class="field__select-wrap">
+              <select id="programme-select" name="programme" class="field__select" required disabled>
+                <option value="">Choose a college first</option>
+              </select>
+              <svg class="field__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5 10 12.5 15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <p id="way-form-feedback" class="form-feedback" role="alert" aria-live="polite" hidden></p>
+
+          <button type="submit" class="btn btn--primary way-form__submit">
+            <span>Show my way</span>
+            <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 3: Your Result -->
+    <section id="your-result" class="section result" aria-labelledby="result-heading" hidden>
+      <div class="container">
+        <div class="result__header">
+          <p class="section-eyebrow">Step 02 — Your Result</p>
+          <h2 id="result-heading" class="section-title">Here is where to go.</h2>
+          <p id="result-summary" class="result__summary"></p>
+        </div>
+
+        <div class="result__grid">
+          <!-- College Directions Card -->
+          <div class="card result-place" id="result-place-card">
+            <span id="result-college-short" class="result-place__tag"></span>
+            <h3 id="result-college-name" class="result-place__name"></h3>
+
+            <svg class="result-place__pin-svg" viewBox="0 0 96 72" fill="none" aria-hidden="true">
+              <polygon points="48,66 90,45 48,24 6,45" fill="#EAE6D7"/>
+              <path d="M48 8 C38.5 8 31 15.5 31 25 C31 38 48 54 48 54 C48 54 65 38 65 25 C65 15.5 57.5 8 48 8 Z" fill="#1F3FBF"/>
+              <path d="M48 8 C57.5 8 65 15.5 65 25 C65 38 48 54 48 54 L48 8 Z" fill="#152C8A"/>
+              <circle cx="48" cy="25" r="6" fill="#FAF9F4"/>
+            </svg>
+
+            <a id="result-maps-btn" class="btn btn--primary" href="#" target="_blank" rel="noopener noreferrer">
+              <span>Open in Google Maps</span>
+              <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 14 14 6m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+
+            <p id="result-maps-fallback" class="result-place__fallback" hidden>Ask a mentor to guide you</p>
+
+            <p class="result-place__note">Not comfortable with maps? Call a mentor.</p>
+          </div>
+
+          <!-- Mentor Card -->
+          <div class="result__mentor-wrap">
+            <p id="result-mentor-notice" class="mentor-notice" hidden></p>
+
+            <article id="result-mentor-card" class="card mentor-card" aria-label="Recommended student mentor">
+              <div class="mentor-card__top">
+                <div>
+                  <p class="mentor-card__role">Student Guide</p>
+                  <h3 id="mentor-name" class="mentor-card__name"></h3>
+                  <p id="mentor-programme" class="mentor-card__programme"></p>
+                </div>
+                <span id="mentor-college-pill" class="pill"></span>
+              </div>
+
+              <p id="mentor-bio" class="mentor-card__bio"></p>
+
+              <div class="mentor-card__meta">
+                <div class="mentor-card__meta-row">
+                  <span class="mentor-card__meta-label">Languages</span>
+                  <div id="mentor-languages" class="mentor-card__meta-row"></div>
+                </div>
+                <div class="mentor-card__meta-row">
+                  <span class="mentor-card__meta-label">Availability</span>
+                  <span id="mentor-availability"></span>
+                </div>
+              </div>
+
+              <div class="mentor-card__actions">
+                <a id="mentor-whatsapp-btn" class="btn btn--secondary" href="#" target="_blank" rel="noopener noreferrer">
+                  <span>Chat on WhatsApp</span>
+                  <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6 14 14 6m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Timetables -->
+    <section id="timetables" class="section timetables" aria-labelledby="timetables-heading">
+      <div class="container timetables__grid">
+        <div class="timetables__intro">
+          <p class="section-eyebrow">Step 03 — Schedule</p>
+          <h2 id="timetables-heading" class="section-title">
+            <span class="hero__line-wrap"><span class="reveal-line">Check your</span></span>
+            <span class="hero__line-wrap"><span class="reveal-line">weekly timetable.</span></span>
+          </h2>
+          <p class="timetables__lead">
+            Look up your official lecture days, times, and rooms straight from Makerere University.
+          </p>
+
+          <!-- Flat paper-cut isometric schedule illustration -->
+          <figure class="timetables__visual" aria-hidden="true">
+            <svg class="timetable-svg" viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="timetable-svg__sheet">
+                <polygon points="180,204 334,126 180,48 26,126" fill="#111833" fill-opacity="0.08"/>
+                <polygon points="180,194 38,122 180,50 322,122" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.5"/>
+                <polygon points="180,50 322,122 252,158 110,86" fill="#EAE6D7" fill-opacity="0.6"/>
+              </g>
+              <g class="timetable-svg__blocks">
+                <!-- Isometric time-slot cards -->
+                <polygon points="94,122 146,96 184,115 132,141" fill="#1F3FBF"/>
+                <polygon points="154,152 206,126 244,145 192,171" fill="#1F3FBF" fill-opacity="0.2" stroke="#1F3FBF" stroke-width="1.6"/>
+                <polygon points="168,108 214,85 256,106 210,129" fill="#D95D39"/>
+                <polygon points="216,136 262,113 294,129 248,152" fill="#152C8A"/>
+              </g>
+            </svg>
+          </figure>
+        </div>
+
+        <div class="card timetables__card">
+          <p class="timetables__note">
+            You can look up your official semester schedule, course unit codes, and lecture rooms on the Makerere University timetable portal.
+          </p>
+
+          <a href="https://timetable.mak.ac.ug" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+            <span>Open Makerere Timetable Portal</span>
+            <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M6 14 14 6m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <p class="timetables__helper">
+            Stuck or unsure how to read a course code, room, or time slot? Ask the Gemini assistant in <strong>Ask Gemini</strong> right below for step-by-step guidance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Ask Gemini -->
+    <section id="ask-gemini" class="section ask-gemini" aria-labelledby="ask-gemini-heading">
+      <div class="container ask-gemini__grid">
+        <div class="ask-gemini__intro">
+          <p class="section-eyebrow">Step 04 — Ask Gemini</p>
+          <h2 id="ask-gemini-heading" class="section-title">
+            <span class="hero__line-wrap"><span class="reveal-line">Orientation</span></span>
+            <span class="hero__line-wrap"><span class="reveal-line">made clear.</span></span>
+          </h2>
+          <p class="ask-gemini__lead">
+            Heard an unfamiliar term at orientation? Paste it here for a plain-language explanation.
+          </p>
+
+          <!-- Flat paper-cut folded note & dialogue illustration -->
+          <figure class="ask-gemini__visual" aria-hidden="true">
+            <svg class="gemini-svg" viewBox="0 0 340 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="gemini-svg__base">
+                <polygon points="170,196 318,122 170,48 22,122" fill="#111833" fill-opacity="0.08"/>
+                <polygon points="170,186 34,118 170,50 306,118" fill="#FAF9F4" stroke="#E7E3D5" stroke-width="1.5"/>
+              </g>
+              <g class="gemini-svg__cards">
+                <!-- Left off-white reply sheet -->
+                <polygon points="84,110 156,74 206,99 134,135" fill="#EAE6D7" stroke="#DDD8C7" stroke-width="1.2"/>
+                <line x1="112" y1="108" x2="152" y2="88" stroke="#1F3FBF" stroke-width="3" stroke-linecap="round"/>
+                <line x1="126" y1="115" x2="170" y2="93" stroke="#1F3FBF" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+                <!-- Right deep blue prompt sheet -->
+                <polygon points="150,142 222,106 272,131 200,167" fill="#1F3FBF"/>
+                <polygon points="222,106 272,131 272,138 200,174 150,149 150,142 200,167" fill="#152C8A"/>
+                <!-- Accent spark diamond -->
+                <polygon points="170,26 178,42 194,50 178,58 170,74 162,58 146,50 162,42" fill="#D95D39"/>
+              </g>
+            </svg>
+          </figure>
+        </div>
+
+        <div class="ask-gemini__panel">
+          <form id="chat-form" class="card chat-box" novalidate>
+            <div class="chat-chips" role="group" aria-label="Common orientation questions">
+              <button type="button" class="chat-chip" data-question="What is a course unit?">What is a course unit?</button>
+              <button type="button" class="chat-chip" data-question="How do I register for my courses?">How do I register for my courses?</button>
+              <button type="button" class="chat-chip" data-question="Where do I find my timetable?">Where do I find my timetable?</button>
+            </div>
+
+            <div class="field">
+              <label class="sr-only" for="chat-input">Paste or type what you did not understand at orientation</label>
+              <textarea
+                id="chat-input"
+                name="message"
+                class="chat-textarea"
+                maxlength="3000"
+                placeholder="Paste or type what you did not understand at orientation"
+                required
+              ></textarea>
+            </div>
+
+            <p id="chat-form-feedback" class="form-feedback" role="alert" aria-live="polite" hidden></p>
+
+            <div class="chat-form__footer">
+              <button type="submit" id="chat-submit" class="btn btn--primary chat-submit">
+                <span>Explain it to me</span>
+                <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <p class="chat-disclaimer">AI can make mistakes. Check important information with your college office.</p>
+            </div>
+          </form>
+
+          <div id="chat-history" class="chat-history" aria-live="polite" aria-label="Conversation with Mak Compass assistant"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GSAP & ScrollTrigger from cdnjs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- App Scripts -->
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/chat.js" defer></script>
+</body>
+</html>
